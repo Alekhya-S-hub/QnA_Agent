@@ -1,0 +1,22 @@
+# Construction Q&A Agent — Requirements
+# Install: pip install -r requirements.txt
+
+# PDF extraction
+pymupdf>=1.24.0
+
+# Llama-3-8B embeddings (build_index.py)
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0        # for device_map="auto" on GPU
+
+# Progress bars
+tqdm>=4.66.0
+
+# Cosine similarity (retriever.py)
+numpy>=1.24.0
+
+# Q&A with GPT-4o-mini (answer.py, chatbot.py)
+openai>=1.30.0
+
+# Optional — faster tokenization
+# sentencepiece>=0.2.0
